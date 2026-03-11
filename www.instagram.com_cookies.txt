@@ -1,0 +1,15 @@
+# Netscape HTTP Cookie File
+# https://curl.haxx.se/rfc/cookie_spec.html
+# This is a generated file! Do not edit.
+
+.instagram.com	TRUE	/	TRUE	1778508988	datr	upYUaZK7zSx77agg4ewY5JGu
+.instagram.com	TRUE	/	TRUE	1778509019	ig_did	1F92C44C-9937-4B1D-A753-A8001A22E959
+.instagram.com	TRUE	/	TRUE	1778509005	ig_nrcb	1
+.instagram.com	TRUE	/	TRUE	1778509008	mid	aRSWugALAAHtj-GLTUSvx4H8wucg
+.instagram.com	TRUE	/	TRUE	1788730889	ps_l	1
+.instagram.com	TRUE	/	TRUE	1788730889	ps_n	1
+.instagram.com	TRUE	/	TRUE	1773842051	wd	1366x647
+.instagram.com	TRUE	/	TRUE	1788789263	csrftoken	K9EHPOLj4O0w70i6i3wspMoM7GQLWiA6
+.instagram.com	TRUE	/	TRUE	1781013263	ds_user_id	41065522468
+.instagram.com	TRUE	/	TRUE	1788731624	sessionid	41065522468%3AA6XCiGZdDTYXYa%3A1%3AAYgTpcDOafPYYfr0eilcoEJVkquvcgPT2RnjAwjKBA
+.instagram.com	TRUE	/	TRUE	0	rur	"RVA\05441065522468\0541804773311:01fef01606b4efd32b1f85171661f7e3c0bc7d16c8672083407695e3fa9634ff370bc483"
